@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "gojeonro",
-    "slug": "gojeonro",
+    "name": "고전로드",
+    "slug": "gojeonroad",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "gojeonro",
+    "scheme": "gojeonroad",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"
