@@ -1,56 +1,45 @@
-# Welcome to your Expo app 👋
+# 고전로드 (GOJEONROAD)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+고전 도서 로드맵, 독서 알람, 집중 타이머를 통해 고전 완독과 독서 습관 형성을 돕는 모바일 앱입니다.
 
-## Get started
+## 현재 상태
 
-1. Install dependencies
+초기 프로토타입 단계입니다.
 
-   ```bash
-   npm install
-   ```
+- 홈, 로드맵, 서재, 설정, 도서 상세, 집중 타이머 화면 구현
+- 고전 도서 8권의 정적 데이터, 동양·서양 필터, 시대순 정렬 구현
+- 30분 타이머, 일시정지·재개, 앱 이탈 횟수 표시 구현
+- 독서 상태는 데모 데이터 기반이며 영구 저장, 실제 알람, 사진 인증은 미구현
+- 나무 키우기·정원 등 게이미피케이션은 보류
 
-2. Start the app
+## 기술 스택
 
-   ```bash
-   npx expo start
-   ```
+Expo SDK 57, React Native 0.86, Expo Router, TypeScript, NativeWind 4, Zustand를 사용합니다.
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## 실행
 
 ```bash
-npm run reset-project
+npm ci
+npx expo start --go
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+프로젝트 SDK와 호환되는 Expo Go가 필요합니다. 기기별 설치 방법은 [Expo Go 안내](https://expo.dev/go)를 확인하세요.
 
-### Other setup steps
+웹 미리보기는 `npm run web`으로 실행합니다.
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+## 검증
 
-## Learn more
+```bash
+npx tsc --noEmit
+npm run lint
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+현재 ESLint 의존성과 설정 파일은 아직 추가되지 않았습니다. `npm run lint`를 처음 실행하면 Expo CLI가 설치 및 설정을 제안할 수 있습니다.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 기획 및 개발 규칙
 
-## Join the community
+- [전체 기획 및 아키텍처](AI_GUIDE/AI_GUIDE.md)
+- [남은 작업](AI_GUIDE/TODO.md)
+- [AI 작업 지침](AGENTS.md)
 
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+변경 전 `AI_GUIDE/AI_GUIDE.md`와 `AI_GUIDE/TODO.md`를 확인합니다. 제품 기획 변경은 진한님과 합의한 뒤 기획서에 먼저 반영하고 구현합니다.

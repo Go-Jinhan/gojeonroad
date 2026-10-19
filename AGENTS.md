@@ -1,3 +1,10 @@
+> **CRITICAL (SSOT)**: Before making any changes, ALWAYS read `AI_GUIDE/AI_GUIDE.md` and `AI_GUIDE/TODO.md`.
+> All feature implementations must strictly follow the specifications in `AI_GUIDE/`. Note that gamification/tree-growing is currently ON HOLD.
+>
+> 🚨 **PLANNING PROTOCOL**:
+> 1. Never arbitrarily change product/planning/architecture specs. ALWAYS ask Jinhan (진한님) and discuss/align first before making planning decisions.
+> 2. Once aligned with Jinhan, the AI MUST automatically update the planning files in `AI_GUIDE/` (`AI_GUIDE.md`, `TODO.md`, `AI_GUIDE-*.md`) BEFORE writing code.
+
 This is an Expo/React Native mobile application. Prioritize mobile-first patterns, performance, and cross-platform compatibility.
 
 ## Expo has changed — do not trust your training data
